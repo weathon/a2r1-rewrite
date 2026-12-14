@@ -1,0 +1,13 @@
+torch
+transformers
+trl
+diffusers
+peft
+datasets
+accelerate
+json-repair
+requests
+python-dotenv
+pillow
+numpy
+wandb
